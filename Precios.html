@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Precios — Food Loop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Navbar -->
+<nav>
+  <a href="index.html" class="logo-link">
+    <img src="images/logo.png" alt="Food Loop" class="logo-img" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-cta">Inicio</a></li>
+    <li><a href="Nosotros.html" class="nav-cta">Nosotros</a></li>
+    <li><a href="Servicios.html" class="nav-cta">Servicios</a></li>
+    <li><a href="Precios.html" class="nav-cta">Precios</a></li>
+    <li><a href="Contacto.html" class="nav-cta">Contacto</a></li>
+  </ul>
+  <button class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Inicio</a>
+  <a href="Nosotros.html">Nosotros</a>
+  <a href="Servicios.html">Servicios</a>
+  <a href="Precios.html">Precios</a>
+  <a href="Contacto.html">Contacto</a>
+</div>
+
+<!-- ──────────── PRECIOS ──────────── -->
+<section id="precios" style="padding-top: 10rem;">
+  <div style="text-align:center; max-width:600px; margin:0 auto 1rem;">
+    <div class="section-label">Transparencia total</div>
+    <h2 class="section-title">Precios <span style="color:var(--green-light)">justos y directos</span></h2>
+    <div class="glow-divider" style="margin:1rem auto 1.2rem;"></div>
+    <p class="section-sub" style="margin:0 auto">Sin costos ocultos, sin sorpresas. Lo que ves es lo que pagas, directo del productor a ti.</p>
+  </div>
+
+  <div class="pricing-grid">
+    <div class="price-card reveal">
+      <div class="price-plan">Familiar</div>
+      <div class="price-name">Casa Verde</div>
+      <div class="price-amount">
+        <span class="price-currency">$</span>
+        <span class="price-num">299</span>
+        <span class="price-period">/mes</span>
+      </div>
+      <div class="price-desc">Ideal para familias de 2 a 4 personas que quieren comer mejor sin complicaciones.</div>
+      <hr class="price-divider"/>
+      <ul class="price-features">
+        <li><span class="check">✓</span> Caja semanal 8–10 kg</li>
+        <li><span class="check">✓</span> 12 variedades de temporada</li>
+        <li><span class="check">✓</span> Entrega a domicilio incluida</li>
+        <li><span class="check">✓</span> App de seguimiento</li>
+        <li><span class="check">✓</span> Recetas semanales</li>
+      </ul>
+      <a href="Contacto.html" class="btn-price">Empezar ahora</a>
+    </div>
+
+    <div class="price-card popular reveal" style="animation-delay:0.1s">
+      <div class="popular-label">⭐ Más popular</div>
+      <div class="price-plan" style="margin-top:1.2rem">Eventos</div>
+      <div class="price-name">Loop Eventos</div>
+      <div class="price-amount">
+        <span class="price-currency">$</span>
+        <span class="price-num">899</span>
+        <span class="price-period">/evento</span>
+      </div>
+      <div class="price-desc">Para eventos de 50 a 500 personas. Logística completa y entrega puntual garantizada.</div>
+      <hr class="price-divider"/>
+      <ul class="price-features">
+        <li><span class="check">✓</span> Volumen personalizado</li>
+        <li><span class="check">✓</span> Coordinador dedicado</li>
+        <li><span class="check">✓</span> Entrega el día del evento</li>
+        <li><span class="check">✓</span> Factura empresarial</li>
+        <li><span class="check">✓</span> Seguro de frescura</li>
+        <li><span class="check">✓</span> Asesoría nutricional</li>
+      </ul>
+      <a href="Contacto.html" class="btn-price orange">Cotizar ahora</a>
+    </div>
+
+    <div class="price-card reveal" style="animation-delay:0.2s">
+      <div class="price-plan">Negocios</div>
+      <div class="price-name">Loop Pro</div>
+      <div class="price-amount">
+        <span class="price-currency">$</span>
+        <span class="price-num">1,499</span>
+        <span class="price-period">/mes</span>
+      </div>
+      <div class="price-desc">Restaurantes, hoteles y cadenas de comida. Suministro continuo al mejor precio directo.</div>
+      <hr class="price-divider"/>
+      <ul class="price-features">
+        <li><span class="check">✓</span> Entregas 3x por semana</li>
+        <li><span class="check">✓</span> 30+ productos disponibles</li>
+        <li><span class="check">✓</span> Trazabilidad completa</li>
+        <li><span class="check">✓</span> Gestor de cuenta</li>
+        <li><span class="check">✓</span> API de inventario</li>
+        <li><span class="check">✓</span> SLA garantizado</li>
+      </ul>
+      <a href="Contacto.html" class="btn-price">Hablar con ventas</a>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────── FOOTER ──────────── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">
+        <img src="images/icon.png" alt="Food Loop" class="footer-logo" />
+      </a>
+      <p>Conectamos productores locales con quienes más importan. Sin intermediarios, con propósito y tecnología.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="Servicios.html">Servicios</a></li>
+        <li><a href="Precios.html">Precios</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Privacidad</a></li>
+        <li><a href="#">Términos de uso</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="#">hola@foodloop.mx</a></li>
+        <li><a href="#">+52 961 234 5678</a></li>
+        <li><a href="#">Chiapas, México</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Food Loop. Todos los derechos reservados.</p>
+    <div class="social-links">
+      <a href="#" class="social-link" aria-label="Instagram">📷</a>
+      <a href="#" class="social-link" aria-label="Facebook">📘</a>
+      <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+      <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

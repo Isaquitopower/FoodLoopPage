@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Loop — Del Productor a Tu Mesa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Navbar -->
+<nav>
+  <a href="index.html" class="logo-link">
+    <img src="images/logo.png" alt="Food Loop" class="logo-img" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-cta">Inicio</a></li>
+    <li><a href="Nosotros.html" class="nav-cta">Nosotros</a></li>
+    <li><a href="Servicios.html" class="nav-cta">Servicios</a></li>
+    <li><a href="Precios.html" class="nav-cta">Precios</a></li>
+    <li><a href="Contacto.html" class="nav-cta">Contacto</a></li>
+  </ul>
+  <button class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Inicio</a>
+  <a href="Nosotros.html">Nosotros</a>
+  <a href="Servicios.html">Servicios</a>
+  <a href="Precios.html">Precios</a>
+  <a href="Contacto.html">Contacto</a>
+</div>
+
+<!-- ──────────── HERO ──────────── -->
+<section id="inicio">
+  <div class="hero-bg"></div>
+  <canvas class="particles-canvas" id="particles"></canvas>
+
+  <div class="float-shape fs1"></div>
+  <div class="float-shape fs2"></div>
+  <div class="float-shape fs3"></div>
+
+  <div class="float-icon fi1">🌿</div>
+  <div class="float-icon fi2">🍊</div>
+  <div class="float-icon fi3">🥦</div>
+  <div class="float-icon fi4">♻️</div>
+
+  <div class="hero-content">
+    <div class="hero-tag">🌱 Tecnología + Sustentabilidad</div>
+    <h1 class="hero-title">
+      Del <span class="accent2">Productor</span><br/>
+      directo a<br/>
+      <span class="accent">Tu Mesa</span>
+    </h1>
+    <p class="hero-sub">
+      Conectamos productores locales con familias, eventos y negocios.
+      Sin intermediarios. Sin desperdicio. Con propósito.
+    </p>
+    <div class="hero-btns">
+      <a href="Precios.html" class="btn-primary">Explorar planes</a>
+      <a href="Nosotros.html" class="btn-ghost">Conocer más</a>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────── FOOTER ──────────── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">
+        <img src="images/icon.png" alt="Food Loop" class="footer-logo" />
+      </a>
+      <p>Conectamos productores locales con quienes más importan. Sin intermediarios, con propósito y tecnología.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="Servicios.html">Servicios</a></li>
+        <li><a href="Precios.html">Precios</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Privacidad</a></li>
+        <li><a href="#">Términos de uso</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="#">hola@foodloop.mx</a></li>
+        <li><a href="#">+52 961 234 5678</a></li>
+        <li><a href="#">Chiapas, México</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Food Loop. Todos los derechos reservados.</p>
+    <div class="social-links">
+      <a href="#" class="social-link" aria-label="Instagram">📷</a>
+      <a href="#" class="social-link" aria-label="Facebook">📘</a>
+      <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+      <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>

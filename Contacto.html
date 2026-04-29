@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — Food Loop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Navbar -->
+<nav>
+  <a href="index.html" class="logo-link">
+    <img src="images/logo.png" alt="Food Loop" class="logo-img" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-cta">Inicio</a></li>
+    <li><a href="Nosotros.html" class="nav-cta">Nosotros</a></li>
+    <li><a href="Servicios.html" class="nav-cta">Servicios</a></li>
+    <li><a href="Precios.html" class="nav-cta">Precios</a></li>
+    <li><a href="Contacto.html" class="nav-cta">Contacto</a></li>
+  </ul>
+  <button class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Inicio</a>
+  <a href="Nosotros.html">Nosotros</a>
+  <a href="Servicios.html">Servicios</a>
+  <a href="Precios.html">Precios</a>
+  <a href="Contacto.html">Contacto</a>
+</div>
+
+<!-- ──────────── CONTACTO ──────────── -->
+<section id="contacto" style="padding-top: 10rem;">
+  <div class="contact-wrap">
+    <div>
+      <div class="section-label">Hablemos</div>
+      <h2 class="section-title">¿Listo para <span style="color:var(--orange-light)">cerrar el ciclo?</span></h2>
+      <div class="glow-divider"></div>
+      <p class="section-sub">Cuéntanos tu necesidad y te conectamos con el plan perfecto. Respondemos en menos de 24 horas.</p>
+
+      <div class="contact-info-items">
+        <div class="ci-item reveal">
+          <div class="ci-icon">📧</div>
+          <div>
+            <div class="ci-label">Email</div>
+            <div class="ci-text">hola@foodloop.mx</div>
+          </div>
+        </div>
+        <div class="ci-item reveal" style="animation-delay:0.1s">
+          <div class="ci-icon">📱</div>
+          <div>
+            <div class="ci-label">WhatsApp</div>
+            <div class="ci-text">+52 961 234 5678</div>
+          </div>
+        </div>
+        <div class="ci-item reveal" style="animation-delay:0.2s">
+          <div class="ci-icon">📍</div>
+          <div>
+            <div class="ci-label">Sede</div>
+            <div class="ci-text">Chiapas, México — Envíos nacionales</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form reveal">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Nombre *</label>
+          <input type="text" class="form-input" placeholder="Tu nombre"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email *</label>
+          <input type="email" class="form-input" placeholder="tu@email.com"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Tipo de plan</label>
+        <select class="form-select form-input">
+          <option value="" disabled selected>Selecciona un plan</option>
+          <option>Plan Familiar — Casa Verde</option>
+          <option>Plan Eventos — Loop Eventos</option>
+          <option>Plan Negocios — Loop Pro</option>
+          <option>Tengo dudas, ¡ayúdenme!</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Mensaje</label>
+        <textarea class="form-textarea" placeholder="Cuéntanos sobre tu negocio, cantidad de personas, frecuencia de entrega..."></textarea>
+      </div>
+      <button class="btn-submit" style="animation: pulse-glow 2.5s ease-in-out infinite;">
+        Enviar mensaje 🌱
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────── FOOTER ──────────── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">
+        <img src="images/icon.png" alt="Food Loop" class="footer-logo" />
+      </a>
+      <p>Conectamos productores locales con quienes más importan. Sin intermediarios, con propósito y tecnología.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="Servicios.html">Servicios</a></li>
+        <li><a href="Precios.html">Precios</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Privacidad</a></li>
+        <li><a href="#">Términos de uso</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="#">hola@foodloop.mx</a></li>
+        <li><a href="#">+52 961 234 5678</a></li>
+        <li><a href="#">Chiapas, México</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Food Loop. Todos los derechos reservados.</p>
+    <div class="social-links">
+      <a href="#" class="social-link" aria-label="Instagram">📷</a>
+      <a href="#" class="social-link" aria-label="Facebook">📘</a>
+      <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+      <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

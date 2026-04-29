@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios — Food Loop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Navbar -->
+<nav>
+  <a href="index.html" class="logo-link">
+    <img src="images/logo.png" alt="Food Loop" class="logo-img" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-cta">Inicio</a></li>
+    <li><a href="Nosotros.html" class="nav-cta">Nosotros</a></li>
+    <li><a href="Servicios.html" class="nav-cta">Servicios</a></li>
+    <li><a href="Precios.html" class="nav-cta">Precios</a></li>
+    <li><a href="Contacto.html" class="nav-cta">Contacto</a></li>
+  </ul>
+  <button class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Inicio</a>
+  <a href="Nosotros.html">Nosotros</a>
+  <a href="Servicios.html">Servicios</a>
+  <a href="Precios.html">Precios</a>
+  <a href="Contacto.html">Contacto</a>
+</div>
+
+<!-- ──────────── SERVICIOS ──────────── -->
+<section id="servicios" style="padding-top: 10rem;">
+  <div style="text-align:center; max-width:600px; margin:0 auto 1rem;">
+    <div class="section-label">Lo que ofrecemos</div>
+    <h2 class="section-title">Planes para <span style="color:var(--orange-light)">cada necesidad</span></h2>
+    <div class="glow-divider" style="margin:1rem auto 1.2rem;"></div>
+    <p class="section-sub" style="margin:0 auto">Desde tu hogar hasta grandes eventos, tenemos la solución perfecta de productos frescos y sostenibles.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon">🏠</div>
+      <div class="service-title">Plan Familiar</div>
+      <p class="service-desc">Frutas y verduras frescas de temporada entregadas directamente en tu hogar. Sin intermediarios, sin conservantes.</p>
+      <ul class="service-features">
+        <li>Caja semanal personalizada</li>
+        <li>Selección de temporada</li>
+        <li>Productores locales certificados</li>
+        <li>Entrega a domicilio</li>
+        <li>App de seguimiento</li>
+      </ul>
+    </div>
+
+    <div class="service-card featured reveal" style="animation-delay:0.1s">
+      <div class="featured-badge">Más popular</div>
+      <div class="service-icon">🎉</div>
+      <div class="service-title">Plan Eventos</div>
+      <p class="service-desc">Suministro masivo de productos frescos para bodas, corporativos, festivales y cualquier evento de gran escala.</p>
+      <ul class="service-features">
+        <li>Volúmenes personalizados</li>
+        <li>Coordinación logística</li>
+        <li>Entrega puntual garantizada</li>
+        <li>Asesoría nutricional incluida</li>
+        <li>Facturación empresarial</li>
+      </ul>
+    </div>
+
+    <div class="service-card reveal" style="animation-delay:0.2s">
+      <div class="service-icon">🍽️</div>
+      <div class="service-title">Plan Negocios</div>
+      <p class="service-desc">Solución integral para restaurantes, cafeterías, hoteles y tiendas gourmet que requieren calidad constante.</p>
+      <ul class="service-features">
+        <li>Suministro regular programado</li>
+        <li>Precios mayoristas directos</li>
+        <li>Gestor de cuenta dedicado</li>
+        <li>Inventario bajo demanda</li>
+        <li>Trazabilidad completa</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────── FOOTER ──────────── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">
+        <img src="images/icon.png" alt="Food Loop" class="footer-logo" />
+      </a>
+      <p>Conectamos productores locales con quienes más importan. Sin intermediarios, con propósito y tecnología.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="Nosotros.html">Nosotros</a></li>
+        <li><a href="Servicios.html">Servicios</a></li>
+        <li><a href="Precios.html">Precios</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Privacidad</a></li>
+        <li><a href="#">Términos de uso</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="#">hola@foodloop.mx</a></li>
+        <li><a href="#">+52 961 234 5678</a></li>
+        <li><a href="#">Chiapas, México</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Food Loop. Todos los derechos reservados.</p>
+    <div class="social-links">
+      <a href="#" class="social-link" aria-label="Instagram">📷</a>
+      <a href="#" class="social-link" aria-label="Facebook">📘</a>
+      <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+      <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
